@@ -1,0 +1,92 @@
+{
+  "UI_LXPERF_name": {
+    "EN": "LX Better Performance on low PCs",
+    "ES": "LX Mejor rendimiento en PCs modestas",
+    "RU": "LX Лучшая производительность на слабых ПК"
+  },
+  "UI_LXPERF_desc": {
+    "EN": "Measured, not guessed. On a real PC, 29.6 percent of all frozen frame time fires with a median of 111 corpses on screen. B42 only removes corpses by TIME (216 hours by default) and has no density cap at all.",
+    "ES": "Medido, no adivinado. En una PC real, el 29,6 por ciento del tiempo de cuadros congelados ocurre con una mediana de 111 cadáveres en pantalla. B42 solo los borra por TIEMPO (216 horas de fábrica) y no tiene ningún tope por densidad.",
+    "RU": "Измерено, а не угадано. На реальном ПК 29,6 процента времени застывших кадров приходится на случаи с медианой в 111 трупов на экране. B42 убирает трупы только по ВРЕМЕНИ (216 часов по умолчанию) и не имеет предела по плотности."
+  },
+  "UI_LXPERF_corpses": {
+    "EN": "Cap corpses near the players",
+    "ES": "Limitar los cadáveres cerca de los jugadores",
+    "RU": "Ограничить число трупов рядом с игроками"
+  },
+  "UI_LXPERF_corpses_tip": {
+    "EN": "OFF by default, because it changes your game: removed corpses take what they carry with them, and flies and corpse sickness change too. It does nothing on a server.",
+    "ES": "APAGADO de fábrica, porque cambia tu partida: los cadáveres que se van se llevan lo que tienen encima, y también cambian las moscas y la enfermedad por cuerpos. No hace nada en un servidor.",
+    "RU": "ВЫКЛЮЧЕНО по умолчанию, потому что это меняет игру: удалённые трупы уносят всё, что на них есть, а также меняются мухи и болезнь от трупов. На сервере ничего не делает."
+  },
+  "UI_LXPERF_slow": {
+    "EN": "Only when the game runs slow",
+    "ES": "Solo cuando el juego va lento",
+    "RU": "Только когда игра тормозит"
+  },
+  "UI_LXPERF_slow_tip": {
+    "EN": "On, corpses are removed only after a few seconds below the FPS you set. Off, whenever there are too many.",
+    "ES": "Activado, solo se sacan cadáveres después de unos segundos por debajo de los FPS que elijas. Desactivado, siempre que haya de más.",
+    "RU": "Включено — трупы удаляются только после нескольких секунд ниже заданного FPS. Выключено — всегда, когда их слишком много."
+  },
+  "UI_LXPERF_fps": {
+    "EN": "Slow means fewer FPS than",
+    "ES": "Va lento con menos FPS que",
+    "RU": "Медленно — это меньше FPS, чем"
+  },
+  "UI_LXPERF_fps_tip": {
+    "EN": "If you cap the game at 30 FPS, use 25 or less: otherwise it always counts as slow.",
+    "ES": "Si limitás el juego a 30 FPS, usá 25 o menos: si no, siempre cuenta como lento.",
+    "RU": "Если игра ограничена 30 FPS, ставьте 25 или меньше, иначе она всегда считается медленной."
+  },
+  "UI_LXPERF_max": {
+    "EN": "Corpses allowed nearby",
+    "ES": "Cadáveres tolerados cerca",
+    "RU": "Допустимое число трупов рядом"
+  },
+  "UI_LXPERF_max_tip": {
+    "EN": "Above this count the farthest corpses are removed. The stutter starts around 100, so anything well under that keeps you out of it.",
+    "ES": "Pasado ese número se sacan los más lejanos. Los tirones arrancan cerca de 100, así que cualquier valor bastante menor te mantiene afuera.",
+    "RU": "Сверх этого числа удаляются самые дальние. Подтормаживания начинаются около 100."
+  },
+  "UI_LXPERF_radius": {
+    "EN": "What counts as nearby (tiles)",
+    "ES": "Qué cuenta como cerca (casillas)",
+    "RU": "Что считается рядом (клетки)"
+  },
+  "UI_LXPERF_radius_tip": {
+    "EN": "The area checked around every local player, including the floors below and the one above. In split-screen it covers everyone.",
+    "ES": "La zona que se revisa alrededor de cada jugador local, con los pisos de abajo y el de arriba. En pantalla dividida cubre a todos.",
+    "RU": "Область вокруг каждого локального игрока, включая этажи ниже и один выше. На разделённом экране охватывает всех."
+  },
+  "UI_LXPERF_loot": {
+    "EN": "Never remove corpses holding items",
+    "ES": "Nunca sacar cadáveres con cosas encima",
+    "RU": "Никогда не удалять трупы с вещами"
+  },
+  "UI_LXPERF_loot_tip": {
+    "EN": "On, a corpse with anything besides the clothes it wears is left alone: a weapon stuck in it, a backpack, or what you found when searching it. What you have not searched yet does not count. Off removes those too.",
+    "ES": "Activado, no se toca un cuerpo que tenga algo más que la ropa puesta: un arma clavada, una mochila o lo que encontraste al revisarlo. Lo que todavía no revisaste no cuenta. Desactivado saca también esos.",
+    "RU": "Включено — не трогается труп, на котором есть что-то кроме надетой одежды: застрявшее оружие, рюкзак или то, что вы нашли при обыске. Необысканное не считается. Выключено — удаляются и такие."
+  },
+  "UI_LXPERF_notice": {
+    "EN": "Say how many were removed",
+    "ES": "Avisar cuántos se sacaron",
+    "RU": "Сообщать, сколько удалено"
+  },
+  "UI_LXPERF_notice_tip": {
+    "EN": "A short text over each player's head after a clean-up.",
+    "ES": "Un texto corto sobre la cabeza de cada jugador después de limpiar.",
+    "RU": "Короткий текст над головой каждого игрока после очистки."
+  },
+  "UI_LXPERF_cleaned": {
+    "EN": "Far corpses removed: %1",
+    "ES": "Cadáveres lejanos retirados: %1",
+    "RU": "Удалено дальних трупов: %1"
+  },
+  "UI_LXPERF_broken": {
+    "EN": "LX Better Performance: the corpse cap hit an error and switched itself off for this session.",
+    "ES": "LX Better Performance: el límite de cadáveres tuvo un error y se apagó por esta sesión.",
+    "RU": "LX Better Performance: ограничение трупов вызвало ошибку и отключилось до конца сеанса."
+  }
+}

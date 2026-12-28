@@ -2,11 +2,19 @@
     "UI_LXPERF_name": "LX Better Performance on low PCs",
     "UI_LXPERF_desc": "Measured, not guessed. On a real PC, 29.6 percent of all frozen frame time fires with a median of 111 corpses on screen. B42 only removes corpses by TIME (216 hours by default) and has no density cap at all.",
     "UI_LXPERF_corpses": "Cap corpses near the players",
-    "UI_LXPERF_corpses_tip": "OFF by default, because it changes your game: removed corpses take their loot with them, and flies and corpse sickness change too. Turn it on only if the stutter bothers you more than that.",
+    "UI_LXPERF_corpses_tip": "OFF by default, because it changes your game: removed corpses take what they carry with them, and flies and corpse sickness change too. It does nothing on a server.",
+    "UI_LXPERF_slow": "Only when the game runs slow",
+    "UI_LXPERF_slow_tip": "On, corpses are removed only after a few seconds below the FPS you set. Off, whenever there are too many.",
+    "UI_LXPERF_fps": "Slow means fewer FPS than",
+    "UI_LXPERF_fps_tip": "If you cap the game at 30 FPS, use 25 or less: otherwise it always counts as slow.",
     "UI_LXPERF_max": "Corpses allowed nearby",
-    "UI_LXPERF_max_tip": "Above this count the farthest corpses are removed. The problem regime starts around 100, so anything well under that keeps you out of it.",
+    "UI_LXPERF_max_tip": "Above this count the farthest corpses are removed. The stutter starts around 100, so anything well under that keeps you out of it.",
     "UI_LXPERF_radius": "What counts as nearby (tiles)",
-    "UI_LXPERF_radius_tip": "The box checked around every local player. In split-screen it covers both of you, because the other player's corpses are in your frame too.",
+    "UI_LXPERF_radius_tip": "The area checked around every local player, including the floors below and the one above. In split-screen it covers everyone.",
     "UI_LXPERF_loot": "Never remove corpses holding items",
-    "UI_LXPERF_loot_tip": "On, a corpse that still has anything on it is left alone, so you never lose loot. Off is more aggressive and frees more frames."
+    "UI_LXPERF_loot_tip": "On, a corpse with anything besides the clothes it wears is left alone: a weapon stuck in it, a backpack, or what you found when searching it. What you have not searched yet does not count. Off removes those too.",
+    "UI_LXPERF_notice": "Say how many were removed",
+    "UI_LXPERF_notice_tip": "A short text over each player's head after a clean-up.",
+    "UI_LXPERF_cleaned": "Far corpses removed: %1",
+    "UI_LXPERF_broken": "LX Better Performance: the corpse cap hit an error and switched itself off for this session."
 }
